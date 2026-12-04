@@ -41,8 +41,8 @@ choix de Lucien ; les simples erreurs techniques ont déjà été corrigées.
 - Exposé du 26 novembre 2026 au groupe de travail « Algèbre de Hall et algèbres
   amassées », au LAMFA à Amiens : « Representations of quivers and Gabriel’s
   theorem ». Date, titre et lieu confirmés par Lucien ; les notes de cet exposé
-  restent à fournir. Les notes des neuf exposés listés ci-dessous ont été reçues
-  et reliées le 4 décembre 2026.
+  et de celui de Lille sont maintenant reliées. Les notes des onze exposés
+  listés ci-dessous ont été reçues et reliées le 4 décembre 2026.
 - Récital Bach du 22 novembre 2026 : page dédiée `recital-bach-2026.html`, vidéo
   YouTube (Courante de la Suite n° 2), programme, affiche et courrier des lecteurs
   fournis par Lucien et annonce JDS. Les trois
@@ -63,16 +63,20 @@ choix de Lucien ; les simples erreurs techniques ont déjà été corrigées.
 
 ## Notes d’exposés ajoutées
 
-Lucien recherche encore les notes de Lille (15 octobre 2026) et d’Amiens
-(26 novembre 2026) ; les liens seront ajoutés à réception.
+Les PDF de Lille (15 octobre 2026) et d’Amiens (26 novembre 2026) ont été
+reçus pendant la mise à jour et reliés depuis `Talks.html`. Leurs premières
+pages ont été vérifiées : théorème de décomposition BPS à Lille et représentations
+de carquois à Amiens. Aucun fichier supplémentaire n’est attendu pour ces deux exposés.
 
-Les cinq PDF fournis par Lucien le 4 décembre 2026 sont reliés depuis la liste
-`Talks.html` et depuis les neuf pages de résumé correspondantes. Les liens
+Les sept PDF fournis par Lucien le 4 décembre 2026 sont reliés aux onze exposés
+correspondants depuis `Talks.html` et depuis les neuf pages de résumé existantes. Les liens
 auparavant absents sont donc complétés, avec les associations indiquées par
 Lucien. Les fichiers PDF et leurs noms sont conservés sans modification.
 
 | Date | Exposé / lieu | Notes publiées |
 | --- | --- | --- |
+| 26 novembre 2026 | Representations of quivers and Gabriel’s theorem — LAMFA, Amiens | `Groupe-travail-amiens.pdf` |
+| 15 octobre 2026 | The BPS decomposition theorem — GRAAL, Lille | `Lille15October2026.pdf` |
 | 9 septembre 2026 | Global BPS Lie algebra and tautological generation — Oxford | `OxfordSeptember2026.pdf` |
 | 13 août 2026 | The BPS sheaf for preprojective algebras and moduli of Higgs bundles — Tianyuan / Kunming | `KunmingAugust13.pdf` |
 | 18 juin 2026 | Weyl group actions on quiver varieties — Angers | `BPSpreproj.pdf` |
@@ -96,7 +100,7 @@ résumé de l'exposé à Shanghai.
 | Point | Complément possible |
 | --- | --- |
 | Interview SLMath 2024 | Le PDF est disponible, mais le texte annonce encore une publication future sur le site SLMath. Fournir le lien direct si elle a été publiée, ou confirmer que seule la version PDF doit être proposée. Aucune entrée au nom de Lucien n'a été retrouvée dans la page consultée. |
-| Exposés récents | Les trois exposés des 15 octobre, 9 novembre et 10 novembre 2026 ont été réintégrés depuis l'historique et vérifiés sur les sites des organisateurs. L’exposé « Representations of quivers and Gabriel’s theorem » du 26 novembre 2026, au groupe de travail « Algèbre de Hall et algèbres amassées » au LAMFA à Amiens, est ajouté avec les informations confirmées par Lucien ; ses notes pourront être ajoutées lorsqu’elles seront fournies. Fournir les liens vidéo directs des deux conférences du M-Seminar de novembre 2026 si disponibles. |
+| Exposés récents | Les trois exposés des 15 octobre, 9 novembre et 10 novembre 2026 ont été réintégrés depuis l'historique et vérifiés sur les sites des organisateurs. L’exposé « Representations of quivers and Gabriel’s theorem » du 26 novembre 2026, au groupe de travail « Algèbre de Hall et algèbres amassées » au LAMFA à Amiens, est ajouté avec les informations confirmées par Lucien ; ses notes et celles de Lille sont maintenant publiées. Fournir les liens vidéo directs des deux conférences du M-Seminar de novembre 2026 si disponibles. |
 | EGRET, Sasha Minets | `Sasha-Minets-0912.html` ne contient que le titre « Mirror symmetry and compactified Jacobians » : fournir le résumé si disponible. |
 | EGRET, Dougal Davis et Lucien Hennecart | Les séances du 14 mars 2022 (« Elliptic Quantum Groups ») et du 21 mars 2022 (« The top-CoHA of a smooth projective curve ») disposent de notes mais pas de résumé HTML. On peut ajouter les résumés, mais ces archives sont déjà utilisables. |
 | Skye 2023 | Plusieurs intervenants ne sont désignés que par un prénom dans la page et dans le programme PDF. Fournir les noms complets si souhaité : Magdalena, Robert, Nikola, Thibault, Alyosha, Marco, Sebastian, Shivang, Patrick, Noah, Tanguy, Sarunas et Woonam. |
