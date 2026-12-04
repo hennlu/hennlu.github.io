@@ -5,25 +5,39 @@ sur une colonne, coordonnées et photographie en tête. Les PDF et images n'ont
 pas été modifiés. Les informations ci-dessous demandent une précision ou un
 choix de Lucien ; les simples erreurs techniques ont déjà été corrigées.
 
-## Priorités
+## Informations confirmées le 4 décembre 2026
+
+- Cours de faisceaux pervers : six vendredis, du 19 mars au 23 avril 2027, de
+  10 h 45 à 12 h 45 puis de 14 h à 16 h. Dates : 19 et 26 mars ; 2, 9, 16 et
+  23 avril. Les deux accueils et la page du cours ont été mis à jour.
+- ReSCoS : titre développé et résumé fournis par Lucien, intégrés en retirant
+  le passage sur les deux conjectures et l'en-tête parasite du PDF.
+- Recrutements ANR : possibilité en 2027 ou 2028, calendrier non arrêté.
+- Ensemble baroque : participation depuis 2025. Les concerts de Moreuil,
+  Poulainville, Béthancourt-en-Valois, Chroma, Ferrières et Saint-Acheul ont été
+  documentés à partir des annonces et des archives de l'orchestre ; ils datent
+  de 2026. Lucien a confirmé le 20 septembre pour Béthancourt-en-Valois.
+- Les notes d'exposés seront envoyées ultérieurement par Lucien. Les documents
+  du récital Bach du 22 novembre 2026 seront ajoutés lors d'une prochaine étape.
+
+## Priorités restantes
 
 | Point | État observé | Information à fournir ou décision à prendre |
 | --- | --- | --- |
 | CV | `cv2web.pdf` présente encore un postdoctorant à Édimbourg, avec ancienne adresse, ancien courriel et publications arrêtées en 2023. `CVe/cv2web.pdf` est une version encore antérieure, à Orsay. | Fournir le CV actuel ou les éléments définitifs pour le refaire : poste CNRS, publications, financements, responsabilités, enseignements et encadrements récents. Le lien public existant sera conservé. |
-| Dates du cours 2027 | Les deux accueils annoncent **1er mars–9 avril 2027**. Le [calendrier officiel du master](https://master-math-fonda.imj-prg.fr/2026-27/cours.html), consulté le 4 décembre, place les cours spécialisés dont celui de Lucien dans la période **8 mars–23 avril 2027**. | Confirmer les dates propres au cours avant de modifier cette information. La page `Teaching2026-2027.html` reprend pour l'instant la période déjà annoncée sur le site. |
-| Informations pratiques du cours | La page manquante a été créée et reliée à la [fiche officielle](https://master-math-fonda.imj-prg.fr/2026-27/fiches/Hennecart-spe.html). | Ajouter jours, horaires, lieu/salle, modalités d'évaluation et notes de cours lorsqu'ils seront fixés. La langue dépend des souhaits des étudiants selon la fiche officielle. |
-| Projet ANR ReSCoS | Présentation générale et objectifs assez génériques. | Fournir l'intitulé développé, la référence ANR, le résumé scientifique à publier et, si souhaité, les axes précis, collaborateurs et partenaires. |
-| Recrutements ANR | Un doctorant et un postdoctorant sont annoncés, sans offre détaillée. | Préciser sujets, durée, dates de début, critères, pièces demandées, échéances et lien de candidature. |
+| Informations pratiques du cours | Dates et horaires confirmés et publiés. | Ajouter le lieu/la salle, les modalités d’évaluation et les notes de cours lorsqu’ils seront fixés. La langue dépend des souhaits des étudiants selon la fiche officielle. |
+| Projet ANR ReSCoS | Titre complet et résumé scientifique publiés, sans le passage sur les conjectures. | Fournir la référence ANR et, si souhaité, les collaborateurs et partenaires à afficher. |
+| Recrutements ANR | Un doctorant et un postdoctorant sont annoncés ; recrutements possibles en 2027 ou 2028. | Préciser sujets, durée, dates de début, critères, pièces demandées, échéances et lien de candidature lorsque le calendrier sera arrêté. |
 | Vie du projet ANR | Activités et publications restent « To be announced ». | Indiquer les premières activités, personnes recrutées et publications à rattacher au projet lorsque ces informations seront disponibles. Le projet commence le 1er janvier 2027 : ces rubriques peuvent rester en attente d'ici là. |
 | Publications | La liste mélange dates de prépublication et dates de publication ; plusieurs articles portent encore la mention « arXiv version ». | Signaler les acceptations et références définitives non publiques, et choisir si l'on affiche systématiquement la date de première version, l'année de publication, ou les deux. Les titres vérifiables ont été corrigés, sans inventer de statut éditorial. |
-| Musique | Les annonces 2025–2026 sont désormais présentées comme des annonces archivées. L'entrée dans l'ensemble baroque reste indiquée « From September », sans année. | Confirmer l'année d'entrée et les ensembles actuels ; fournir la sélection de concerts récents et futurs à afficher, les programmes, affiches, photos/vidéos et éventuels liens de réservation. Préciser notamment le contenu à publier sur le récital Bach du 22 novembre 2026. |
+| Musique | Entrée dans l’ensemble baroque en 2025 confirmée ; six concerts de 2026 documentés. | Documents du récital Bach à ajouter ultérieurement, selon le souhait de Lucien. |
 | Encadrement | `supervision.html` reprend le projet de licence sur les catégories de Deligne (2023–2024) et n'est pas reliée depuis l'accueil. `supervision-master-PhD.html` ne donne qu'un lien général vers MathPhDInFrance. | Indiquer les encadrements actuels/passés à afficher et les sujets de stage/thèse à proposer ; décider si ces pages doivent être mises en avant dans l'enseignement. |
 
 ## Notes d'exposés absentes
 
 Les neuf liens suivants étaient vides ou pointaient vers un fichier absent.
 Les exposés et leurs résumés sont conservés ; seuls les faux liens « notes »
-ont été retirés. Fournir les PDF si leur publication est souhaitée.
+ont été retirés. Lucien a indiqué qu’il enverrait les PDF ultérieurement.
 
 | Date | Exposé / lieu | État du lien d'origine |
 | --- | --- | --- |
