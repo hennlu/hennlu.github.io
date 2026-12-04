@@ -63,6 +63,13 @@ footer .center { display: block; }
 .project-heading { width: 72%; text-align: center; vertical-align: middle; }
 .project-logo { width: 28%; text-align: left; vertical-align: middle; }
 .project-logo img { width: 100%; max-width: 600px; }
+.recital-page #global { max-width: 900px; }
+.recital-page h2 { font-size: 21px; margin-top: 2rem; }
+.recital-page figcaption { font-size: 0.9em; margin-top: 0.5rem; }
+.recital-video { max-width: 315px; margin: 1.5rem auto; }
+.recital-video iframe { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border: 0; }
+.recital-poster { max-width: 340px; margin: 1.5rem auto; }
+.recital-poster img { display: block; }
 @media (max-width: 760px) {
     #global { padding: 12px; }
     .navigation { justify-content: flex-start; }

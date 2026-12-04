@@ -17,8 +17,15 @@ choix de Lucien ; les simples erreurs techniques ont déjà été corrigées.
   Poulainville, Béthancourt-en-Valois, Chroma, Ferrières et Saint-Acheul ont été
   documentés à partir des annonces et des archives de l'orchestre ; ils datent
   de 2026. Lucien a confirmé le 20 septembre pour Béthancourt-en-Valois.
-- Les notes d'exposés seront envoyées ultérieurement par Lucien. Les documents
-  du récital Bach du 22 novembre 2026 seront ajoutés lors d'une prochaine étape.
+- Exposé du 26 novembre 2026 au groupe de travail « Algèbre de Hall et algèbres
+  amassées », au LAMFA à Amiens : « Representations of quivers and Gabriel’s
+  theorem ». Date, titre et lieu confirmés par Lucien. Les notes d’exposés seront
+  envoyées ultérieurement.
+- Récital Bach du 22 novembre 2026 : page dédiée `recital-bach-2026.html`, vidéo
+  YouTube (Courante de la Suite n° 2), programme, affiche et courrier des lecteurs
+  fournis par Lucien, annonces Somme Tourisme, JDS et Wake Up Amiens. Les trois
+  documents sont publiés sans modification. Les photographies seront ajoutées
+  ultérieurement.
 
 ## Priorités restantes
 
@@ -30,7 +37,7 @@ choix de Lucien ; les simples erreurs techniques ont déjà été corrigées.
 | Recrutements ANR | Un doctorant et un postdoctorant sont annoncés ; recrutements possibles en 2027 ou 2028. | Préciser sujets, durée, dates de début, critères, pièces demandées, échéances et lien de candidature lorsque le calendrier sera arrêté. |
 | Vie du projet ANR | Activités et publications restent « To be announced ». | Indiquer les premières activités, personnes recrutées et publications à rattacher au projet lorsque ces informations seront disponibles. Le projet commence le 1er janvier 2027 : ces rubriques peuvent rester en attente d'ici là. |
 | Publications | La liste mélange dates de prépublication et dates de publication ; plusieurs articles portent encore la mention « arXiv version ». | Signaler les acceptations et références définitives non publiques, et choisir si l'on affiche systématiquement la date de première version, l'année de publication, ou les deux. Les titres vérifiables ont été corrigés, sans inventer de statut éditorial. |
-| Musique | Entrée dans l’ensemble baroque en 2025 confirmée ; six concerts de 2026 documentés. | Documents du récital Bach à ajouter ultérieurement, selon le souhait de Lucien. |
+| Musique | Entrée dans l’ensemble baroque en 2025 confirmée ; six concerts de 2026 documentés. Page du récital Bach créée avec vidéo, annonces et documents. | Fournir les photographies du récital à publier, avec les éventuels crédits et légendes. |
 | Encadrement | `supervision.html` reprend le projet de licence sur les catégories de Deligne (2023–2024) et n'est pas reliée depuis l'accueil. `supervision-master-PhD.html` ne donne qu'un lien général vers MathPhDInFrance. | Indiquer les encadrements actuels/passés à afficher et les sujets de stage/thèse à proposer ; décider si ces pages doivent être mises en avant dans l'enseignement. |
 
 ## Notes d'exposés absentes
@@ -61,7 +68,7 @@ résumé de l'exposé à Shanghai.
 | Point | Complément possible |
 | --- | --- |
 | Interview SLMath 2024 | Le PDF est disponible, mais le texte annonce encore une publication future sur le site SLMath. Fournir le lien direct si elle a été publiée, ou confirmer que seule la version PDF doit être proposée. Aucune entrée au nom de Lucien n'a été retrouvée dans la page consultée. |
-| Exposés récents | Les trois exposés des 15 octobre, 9 novembre et 10 novembre 2026 ont été réintégrés depuis l'historique et vérifiés sur les sites des organisateurs. Ajouter d'éventuels autres exposés après cette date et leurs ressources ; fournir les liens vidéo directs des deux conférences du M-Seminar de novembre 2026 si disponibles. |
+| Exposés récents | Les trois exposés des 15 octobre, 9 novembre et 10 novembre 2026 ont été réintégrés depuis l'historique et vérifiés sur les sites des organisateurs. L’exposé « Representations of quivers and Gabriel’s theorem » du 26 novembre 2026, au groupe de travail « Algèbre de Hall et algèbres amassées » au LAMFA à Amiens, est ajouté avec les informations confirmées par Lucien ; ses notes pourront être ajoutées lorsqu’elles seront fournies. Fournir les liens vidéo directs des deux conférences du M-Seminar de novembre 2026 si disponibles. |
 | EGRET, Sasha Minets | `Sasha-Minets-0912.html` ne contient que le titre « Mirror symmetry and compactified Jacobians » : fournir le résumé si disponible. |
 | EGRET, Dougal Davis et Lucien Hennecart | Les séances du 14 mars 2022 (« Elliptic Quantum Groups ») et du 21 mars 2022 (« The top-CoHA of a smooth projective curve ») disposent de notes mais pas de résumé HTML. On peut ajouter les résumés, mais ces archives sont déjà utilisables. |
 | Skye 2023 | Plusieurs intervenants ne sont désignés que par un prénom dans la page et dans le programme PDF. Fournir les noms complets si souhaité : Magdalena, Robert, Nikola, Thibault, Alyosha, Marco, Sebastian, Shivang, Patrick, Noah, Tanguy, Sarunas et Woonam. |
@@ -118,7 +125,7 @@ en avant, indiquer les versions à retenir :
 
 ## Contrôles effectués
 
-- 89 pages HTML de contenu : syntaxe HTML5, titres, métadonnées, identifiants,
+- 90 pages HTML de contenu : syntaxe HTML5, titres, métadonnées, identifiants,
   images, liens et ancres internes, versions des ressources, correspondance des
   listes de publications française et anglaise.
 - Expressions mathématiques présentes avant nettoyage comparées après nettoyage.
