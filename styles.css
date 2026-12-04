@@ -43,7 +43,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 .section-title { background-color: var(--banner-color); color: white; padding: 10px; margin: 20px 0; font-size: 1.5em; }
 .section-title a { color: inherit; }
 .language-switcher { display: flex; gap: 8px; align-items: center; margin-right: 16px; }
-.language-switcher img { width: 24px; height: auto; vertical-align: middle; }
+.language-switcher img { width: 24px; max-width: none; height: auto; vertical-align: middle; }
 .language-switcher img:hover { opacity: 0.8; }
 .profile-table { border-spacing: 0; }
 .profile-details { width: 60%; text-align: left; }
