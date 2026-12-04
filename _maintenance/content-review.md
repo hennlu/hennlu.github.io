@@ -23,7 +23,7 @@ choix de Lucien ; les simples erreurs techniques ont déjà été corrigées.
   envoyées ultérieurement.
 - Récital Bach du 22 novembre 2026 : page dédiée `recital-bach-2026.html`, vidéo
   YouTube (Courante de la Suite n° 2), programme, affiche et courrier des lecteurs
-  fournis par Lucien, annonces Somme Tourisme, JDS et Wake Up Amiens. Les trois
+  fournis par Lucien et annonce JDS. Les trois
   documents sont publiés sans modification. Les photographies seront ajoutées
   ultérieurement.
 
