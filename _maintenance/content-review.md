@@ -1,11 +1,32 @@
 # Contenu à compléter — 4 décembre 2026
 
 Le nettoyage conserve la mise en page personnelle : bandeau horizontal, accueil
-sur une colonne, coordonnées et photographie en tête. Les PDF et images n'ont
-pas été modifiés. Les informations ci-dessous demandent une précision ou un
+sur une colonne, coordonnées et photographie en tête. Les documents et images
+sont conservés ; seul le CV public a été remplacé par sa version à jour. Les informations ci-dessous demandent une précision ou un
 choix de Lucien ; les simples erreurs techniques ont déjà été corrigées.
 
 ## Informations confirmées le 4 décembre 2026
+
+- CV web : `cv2web.pdf` remplacé par le PDF de `curvit/cv2-web.tex` du dépôt
+  `hennlu/projets-latex-IA` (blob `383db8838f80a9c15a03129572721700525ccf00`).
+  La version destinée au web, sans coordonnées personnelles ni ligne de
+  bibliothèques Python, a été compilée et ses 13 pages vérifiées. Le chemin
+  public est conservé et les deux liens d’accueil évitent l’ancien cache.
+- Publications : les 18 entrées des deux accueils sont harmonisées avec le CV.
+  Les six articles publiés indiquent les références définitives (revue, volume,
+  année, pages ou numéro d’article), un lien DOI et le lien arXiv. Les douze
+  prépublications indiquent l’année et le nombre de pages du CV. L’ordre, les
+  coauteurs et les liens vers le code Sage sont conservés.
+- ReSCoS : référence officielle **ANR-26-CE40-5612**, ajoutée aux deux accueils
+  et à `anr.html`. Source : données ANR extraites le 2 décembre 2026,
+  [jeu officiel des projets financés](https://www.data.gouv.fr/datasets/anr-01-projets-anr-dos-et-dgds-detail-des-projets-et-des-partenaires?resource_id=afe3d11b-9ea2-48b0-9789-2816d5785466).
+  Le titre, les résumés, la date de début (1er janvier 2027) et le montant
+  (260 709,50 €) correspondent au projet. DOI déclaré dans ces données :
+  `10.67599/ANR-26-CE40-5612`. La [fiche ANR](https://anr.fr/Projet-ANR-26-CE40-5612)
+  et son DOI sont accessibles ; ils confirment Lucien Hennecart et le LAMFA.
+  La fiche affiche « décembre 2026 », alors que les données officielles donnent
+  le 1er janvier 2027 : la date déjà confirmée par Lucien et reprise dans son CV
+  est conservée sur le site.
 
 - Cours de faisceaux pervers : six vendredis, du 19 mars au 23 avril 2027, de
   10 h 45 à 12 h 45 puis de 14 h à 16 h. Dates : 19 et 26 mars ; 2, 9, 16 et
@@ -32,16 +53,18 @@ choix de Lucien ; les simples erreurs techniques ont déjà été corrigées.
 
 | Point | État observé | Information à fournir ou décision à prendre |
 | --- | --- | --- |
-| CV | `cv2web.pdf` présente encore un postdoctorant à Édimbourg, avec ancienne adresse, ancien courriel et publications arrêtées en 2023. `CVe/cv2web.pdf` est une version encore antérieure, à Orsay. | Fournir le CV actuel ou les éléments définitifs pour le refaire : poste CNRS, publications, financements, responsabilités, enseignements et encadrements récents. Le lien public existant sera conservé. |
 | Informations pratiques du cours | Dates et horaires confirmés et publiés. | Ajouter le lieu/la salle, les modalités d’évaluation et les notes de cours lorsqu’ils seront fixés. La langue dépend des souhaits des étudiants selon la fiche officielle. |
-| Projet ANR ReSCoS | Titre complet et résumé scientifique publiés, sans le passage sur les conjectures. | Fournir la référence ANR et, si souhaité, les collaborateurs et partenaires à afficher. |
+| Projet ANR ReSCoS | Titre complet, résumé et référence officielle ANR-26-CE40-5612 publiés. | Préciser les collaborateurs et partenaires à afficher, si souhaité. |
 | Recrutements ANR | Un doctorant et un postdoctorant sont annoncés ; recrutements possibles en 2027 ou 2028. | Préciser sujets, durée, dates de début, critères, pièces demandées, échéances et lien de candidature lorsque le calendrier sera arrêté. |
 | Vie du projet ANR | Activités et publications restent « To be announced ». | Indiquer les premières activités, personnes recrutées et publications à rattacher au projet lorsque ces informations seront disponibles. Le projet commence le 1er janvier 2027 : ces rubriques peuvent rester en attente d'ici là. |
-| Publications | La liste mélange dates de prépublication et dates de publication ; plusieurs articles portent encore la mention « arXiv version ». | Signaler les acceptations et références définitives non publiques, et choisir si l'on affiche systématiquement la date de première version, l'année de publication, ou les deux. Les titres vérifiables ont été corrigés, sans inventer de statut éditorial. |
+| Publications | Les 18 références sont harmonisées avec le CV web ; les six références de revue sont vérifiées auprès des éditeurs. | Signaler uniquement les nouvelles acceptations, parutions ou révisions à ajouter. |
 | Musique | Entrée dans l’ensemble baroque en 2025 confirmée ; six concerts de 2026 documentés. Page du récital Bach créée avec vidéo, annonces et documents. | Fournir les photographies du récital à publier, avec les éventuels crédits et légendes. |
 | Encadrement | `supervision.html` reprend le projet de licence sur les catégories de Deligne (2023–2024) et n'est pas reliée depuis l'accueil. `supervision-master-PhD.html` ne donne qu'un lien général vers MathPhDInFrance. | Indiquer les encadrements actuels/passés à afficher et les sujets de stage/thèse à proposer ; décider si ces pages doivent être mises en avant dans l'enseignement. |
 
 ## Notes d’exposés ajoutées
+
+Lucien recherche encore les notes de Lille (15 octobre 2026) et d’Amiens
+(26 novembre 2026) ; les liens seront ajoutés à réception.
 
 Les cinq PDF fournis par Lucien le 4 décembre 2026 sont reliés depuis la liste
 `Talks.html` et depuis les neuf pages de résumé correspondantes. Les liens
@@ -134,7 +157,8 @@ en avant, indiquer les versions à retenir :
   images, liens et ancres internes, versions des ressources, correspondance des
   listes de publications française et anglaise.
 - Expressions mathématiques présentes avant nettoyage comparées après nettoyage.
-- PDF, images et fichier de vérification Google conservés sans modification.
+- PDF, images et fichier de vérification Google conservés ; le CV public est
+  désormais remplacé par la version web actuelle (13 pages, 97 182 octets).
 - Huit anciens fichiers de modèles/sauvegardes déplacés sans modification dans
   `_archive/legacy/`, hors du site publié.
 - Les résultats datés de la première vérification des liens externes sont dans
@@ -145,3 +169,20 @@ Sources des trois exposés récupérés :
 [15 octobre, Lille](https://math.univ-lille.fr/detail-actu/journee-graal-geometrie-representations-algebre-amiens-lille-a-lille),
 [9 novembre, Kansas](https://events.k-state.edu/event/m-seminar-a-failed-attempt-at-the-deligne-simpson-problem),
 [10 novembre, Kansas](https://events.k-state.edu/event/m-seminar-commutativity-of-the-nilpotent-cohas-of-the-affine-plane).
+
+## Provenance du CV et des références bibliographiques
+
+Le PDF public a été compilé depuis la source web précisée ci-dessus avec
+Tectonic 0.17.0. Pour ce moteur XeTeX, seules les commandes propres à pdfTeX
+(`glyphtounicode`, `pdfgentounicode`) sont conditionnelles ; les caractères
+« € » et « ’ » sont exprimés sous leur forme LaTeX pour éviter des glyphes
+manquants. Le contenu de la source est conservé. Le PDF ne présente ni glyphe
+manquant ni débordement signalé par le moteur.
+
+Références définitives des articles :
+- JIMJ : 25(1) (2026), 477–513, DOI `10.1017/S1474748025101357`.
+- Advances in Mathematics : 441 (2024), article 109536, DOI `10.1016/j.aim.2024.109536`.
+- Transformation Groups : 29(1) (2024), 103–142, DOI `10.1007/s00031-022-09749-1`.
+- Experimental Mathematics : 32(2) (2023), 294–312, DOI `10.1080/10586458.2021.1926012`.
+- Representation Theory : 26 (2022), 17–67, DOI `10.1090/ert/595`.
+- IMRN : 2021(15), 11514–11564, DOI `10.1093/imrn/rnz173`.
