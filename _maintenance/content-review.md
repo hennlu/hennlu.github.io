@@ -19,8 +19,9 @@ choix de Lucien ; les simples erreurs techniques ont déjà été corrigées.
   de 2026. Lucien a confirmé le 20 septembre pour Béthancourt-en-Valois.
 - Exposé du 26 novembre 2026 au groupe de travail « Algèbre de Hall et algèbres
   amassées », au LAMFA à Amiens : « Representations of quivers and Gabriel’s
-  theorem ». Date, titre et lieu confirmés par Lucien. Les notes d’exposés seront
-  envoyées ultérieurement.
+  theorem ». Date, titre et lieu confirmés par Lucien ; les notes de cet exposé
+  restent à fournir. Les notes des neuf exposés listés ci-dessous ont été reçues
+  et reliées le 4 décembre 2026.
 - Récital Bach du 22 novembre 2026 : page dédiée `recital-bach-2026.html`, vidéo
   YouTube (Courante de la Suite n° 2), programme, affiche et courrier des lecteurs
   fournis par Lucien et annonce JDS. Les trois
@@ -40,23 +41,27 @@ choix de Lucien ; les simples erreurs techniques ont déjà été corrigées.
 | Musique | Entrée dans l’ensemble baroque en 2025 confirmée ; six concerts de 2026 documentés. Page du récital Bach créée avec vidéo, annonces et documents. | Fournir les photographies du récital à publier, avec les éventuels crédits et légendes. |
 | Encadrement | `supervision.html` reprend le projet de licence sur les catégories de Deligne (2023–2024) et n'est pas reliée depuis l'accueil. `supervision-master-PhD.html` ne donne qu'un lien général vers MathPhDInFrance. | Indiquer les encadrements actuels/passés à afficher et les sujets de stage/thèse à proposer ; décider si ces pages doivent être mises en avant dans l'enseignement. |
 
-## Notes d'exposés absentes
+## Notes d’exposés ajoutées
 
-Les neuf liens suivants étaient vides ou pointaient vers un fichier absent.
-Les exposés et leurs résumés sont conservés ; seuls les faux liens « notes »
-ont été retirés. Lucien a indiqué qu’il enverrait les PDF ultérieurement.
+Les cinq PDF fournis par Lucien le 4 décembre 2026 sont reliés depuis la liste
+`Talks.html` et depuis les neuf pages de résumé correspondantes. Les liens
+auparavant absents sont donc complétés, avec les associations indiquées par
+Lucien. Les fichiers PDF et leurs noms sont conservés sans modification.
 
-| Date | Exposé / lieu | État du lien d'origine |
+| Date | Exposé / lieu | Notes publiées |
 | --- | --- | --- |
-| 9 septembre 2026 | Global BPS Lie algebra and tautological generation — Oxford | Lien vide |
-| 13 août 2026 | The BPS sheaf for preprojective algebras and moduli of Higgs bundles — Tianyuan / Kunming | Lien vide |
-| 18 juin 2026 | Weyl group actions on quiver varieties — Angers | Lien vide |
-| 22 mai 2026 | The BPS sheaf for preprojective algebras and moduli of Higgs bundles — Darmstadt | Lien vide |
-| 22 avril 2026 | The BPS sheaf for preprojective algebras and moduli of Higgs bundles — Édimbourg | Lien vide |
-| 14 janvier 2026 | The BPS decomposition theorem — Academia Sinica, Taipei | Lien vide |
-| 9 janvier 2026 | The BPS decomposition theorem — Sanya | Lien vide |
-| 23 juin 2025 | Cohomological Mackey formula for representations of reductive groups — SIMIS, Shanghai | `SIMIS-June-2025.pdf` absent |
-| 16 juin 2025 | Cohomological Mackey formula for representations of reductive groups — KIAS, Séoul | `KIAS-June-2025.pdf` absent |
+| 9 septembre 2026 | Global BPS Lie algebra and tautological generation — Oxford | `OxfordSeptember2026.pdf` |
+| 13 août 2026 | The BPS sheaf for preprojective algebras and moduli of Higgs bundles — Tianyuan / Kunming | `KunmingAugust13.pdf` |
+| 18 juin 2026 | Weyl group actions on quiver varieties — Angers | `BPSpreproj.pdf` |
+| 22 mai 2026 | The BPS sheaf for preprojective algebras and moduli of Higgs bundles — Darmstadt | `BPSpreproj.pdf` |
+| 22 avril 2026 | The BPS sheaf for preprojective algebras and moduli of Higgs bundles — Édimbourg | `BPSpreproj.pdf` |
+| 14 janvier 2026 | The BPS decomposition theorem — Academia Sinica, Taipei | `SanyaJanuary2025.pdf` |
+| 9 janvier 2026 | The BPS decomposition theorem — Sanya | `SanyaJanuary2025.pdf` |
+| 23 juin 2025 | Cohomological Mackey formula for representations of reductive groups — SIMIS, Shanghai | `SIMISJune2025.pdf` |
+| 16 juin 2025 | Cohomological Mackey formula for representations of reductive groups — KIAS, Séoul | `SIMISJune2025.pdf` |
+
+Le nom `SanyaJanuary2025.pdf` est conservé tel que fourni ; les dates des deux
+exposés de janvier 2026 ne changent pas.
 
 Les notes du LAMFA du 6 juin 2025 ont été retrouvées et vérifiées visuellement
 (`Journeelamfa2025.pdf`) : aucune intervention n'est nécessaire pour celles-ci.
