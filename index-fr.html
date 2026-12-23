@@ -1,3 +1,5 @@
+---
+---
 <!DOCTYPE html>
 <html lang="fr">
     <head>
@@ -186,7 +188,10 @@
                             </address>
                         </div>
                     </div>
-                    <p> Dernière mise à jour : 23 décembre 2026 </p>
+                    {% assign mois = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre" | split: " " %}
+                    {% assign indice = site.time | date: "%m" | minus: 1 %}
+                    {% assign jour = site.time | date: "%-d" %}
+                    <p> Dernière mise à jour : <time datetime="{{ site.time | date: '%Y-%m-%d' }}">{{ jour }}{% if jour == "1" %}er{% endif %} {{ mois[indice] }} {{ site.time | date: '%Y' }}</time> </p>
                 </footer>
             </div>
         </div>
