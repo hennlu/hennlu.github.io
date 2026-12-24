@@ -13,6 +13,10 @@ branche `main` avec GitHub Pages.
 - `_archive/legacy/` : anciens modèles et sauvegardes, exclus de GitHub Pages.
 - `_maintenance/content-review.md` : liste des compléments de contenu à fournir.
 
+À chaque publication du site, Jekyll inscrit automatiquement la date du jour
+à l’heure de Paris dans le pied de page des deux accueils. Conserver les deux
+lignes `---` au début de ces fichiers pour que Jekyll traite les dates.
+
 ## Vérification avant publication
 
 ```bash
@@ -31,6 +35,7 @@ de la feuille de style et de la configuration MathJax. Cela évite de mélanger
 une nouvelle page avec une ancienne feuille de style conservée par le navigateur.
 Sans cette option, le contrôle ne modifie aucun fichier.
 
-Pour examiner le site localement : `python -m http.server 8000`, puis ouvrir
-`http://localhost:8000/` sur le même ordinateur. Après publication, contrôler les
-deux accueils, une page annexe et le résultat du déploiement GitHub Pages.
+Pour voir les dates en local, lancer `jekyll serve --port 8000` et ouvrir
+`http://localhost:8000/`. Un simple `python -m http.server 8000` affiche les
+expressions de date telles quelles. Après publication, contrôler les deux
+accueils, une page annexe et le résultat du déploiement GitHub Pages.

@@ -1,3 +1,5 @@
+---
+---
 <!DOCTYPE html>
 <html lang="fr">
     <head>
@@ -96,7 +98,7 @@
                                 <li> <a href="https://arxiv.org/abs/2607.06512">Commutativity of nilpotent cohomological Hall algebras of A²</a>, prépublication (2026), 20 pages. </li>
                                 <li> (avec <a href="https://sites.google.com/site/bendavisonmath/">Ben Davison</a>, <a href="https://sites.google.com/view/tasuki-kinjo/home">Tasuki Kinjo</a>, <a href="https://sites.google.com/site/olivierschiffmann/home?authuser=0">Olivier Schiffmann</a> et Eric Vasserot) <a href="https://arxiv.org/abs/2607.01355">Hecke operators on symplectic surfaces and χ-independence</a>, prépublication (2026), 93 pages. </li>
                                 <li> (avec <a href="https://sites.google.com/view/jindalshiv/home">Shivang Jindal</a>) <a href="https://arxiv.org/abs/2602.18102">Degenerations of CoHAs of 2-Calabi–Yau categories</a>, prépublication (2026), 37 pages. </li>
-                                <li> (avec <a href="https://sites.google.com/view/tasuki-kinjo/home">Tasuki Kinjo</a>) <a href="https://arxiv.org/abs/2509.21298">The BPS decomposition theorem</a>, prépublication (2025), 21 pages. </li>
+                                <li> (avec <a href="https://sites.google.com/view/tasuki-kinjo/home">Tasuki Kinjo</a>) <a href="https://arxiv.org/abs/2509.21298">The BPS decomposition theorem</a>, accepté pour publication dans <em>Communications of the American Mathematical Society</em>, 21 pages. </li>
                                 <li> <a href="https://arxiv.org/abs/2505.09483">Cohomological Mackey formula for quotient stacks</a>, prépublication (2025), 48 pages. </li>
                                 <li> <a href="https://arxiv.org/abs/2408.15786">Cohomological integrality for symmetric quotient stacks</a>, prépublication (2024), 47 pages. </li>
                                 <li> <a href="https://doi.org/10.1017/S1474748025101357">Cohomological integrality for weakly symmetric representations of reductive groups</a>, <em>Journal of the Institute of Mathematics of Jussieu</em> 25(1) (2026), 477–513. <a href="https://arxiv.org/abs/2406.09218">arXiv:2406.09218</a> </li>
@@ -173,7 +175,7 @@
                 </div>
                 <div id="biography">
                     <h3 class="section-title"> Quelques éléments de biographie </h3>
-                    <p> Un CV plus détaillé est disponible <a href="cv2web.pdf?v=36ea28bccf43">ici</a>. </p>
+                    <p> Un CV plus détaillé est disponible <a href="cv2web.pdf?v=57d142bd660b">ici</a>. </p>
                     <p> <strong>Décembre 2024 :</strong> Chargé de recherches au CNRS, accueilli par le LAMFA à Amiens. <br/> <strong>Janvier 2024 - Mai 2024 :</strong> Uhlenbeck postdoctoral fellow, SLMath, Berkeley, mentor : <a href="https://math.cornell.edu/yuri-berest">Yuri Berest</a>. <br/> <strong>Septembre 2021 - Novembre 2024 :</strong> Chercheur postdoctoral à l'Université d'Édimbourg, sous la direction de <a href="https://sites.google.com/site/bendavisonmath/">Ben Davison</a>. <br/> <strong>Septembre 2018 - Août 2021 :</strong> Thèse de doctorat sous la supervision d'<a href="https://sites.google.com/site/olivierschiffmann/">Olivier Schiffmann</a>. <br/> <strong>2017 - 2018 :</strong> Master recherche <a href="https://www.imo.universite-paris-saclay.fr/fr/etudiants/masters/mathematiques-et-applications/m2/arithmetique-analyse-geometrie/">M2 AAG</a> à Orsay. <br/> <strong>2017 :</strong> <a href="https://agreg.org/">Agrégation de Mathématiques</a>. Classement : 5e. <br/> <strong>2014 - 2018 :</strong> Élève à l'<a href="https://www.ens-rennes.fr/">ENS de Rennes</a>. <br/> <strong>2012 - 2014 :</strong> Classes préparatoires MPSI - MP* au Lycée Claude Fauriel (Saint-Étienne). <br/> <strong>2012 :</strong> Baccalauréat au Lycée Honoré d'Urfé (Saint-Étienne). </p>
                 </div>
                 <h3 class="section-title" id="musique"> <a href="music.html">Musique</a> </h3>
@@ -186,7 +188,10 @@
                             </address>
                         </div>
                     </div>
-                    <p> Dernière mise à jour : 4 décembre 2026 </p>
+                    {% assign mois = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre" | split: " " %}
+                    {% assign indice = site.time | date: "%m" | minus: 1 %}
+                    {% assign jour = site.time | date: "%-d" %}
+                    <p> Dernière mise à jour : <time datetime="{{ site.time | date: '%Y-%m-%d' }}">{{ jour }}{% if jour == "1" %}er{% endif %} {{ mois[indice] }} {{ site.time | date: '%Y' }}</time> </p>
                 </footer>
             </div>
         </div>

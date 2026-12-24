@@ -50,13 +50,15 @@ def main():
     # Git tracks downloads even in a sparse checkout; unstaged deletions do not count.
     available = git_paths("ls-files", "-z", "--cached", "--others", "--exclude-standard")
     available -= git_paths("diff", "--name-only", "--diff-filter=D", "-z")
-    documents = {p.name: BeautifulSoup(p.read_text(), "html5lib") for p in pages}
+    # Jekyll removes the empty front matter before serving the two homepages.
+    sources = {p.name: p.read_text().removeprefix("---\n---\n") for p in pages}
+    documents = {name: BeautifulSoup(source, "html5lib") for name, source in sources.items()}
     errors = []
     references = 0
     for page in pages:
         name, soup = page.name, documents[page.name]
         html = html5lib.HTMLParser()
-        html.parse(page.read_text())
+        html.parse(sources[name])
         errors.extend(f"{name}: HTML {line}:{col} {code}" for (line, col), code, _ in html.errors)
         for selector in ("html[lang]", "meta[charset]", 'meta[name="viewport"]', "title", "h1", "#global"):
             if not soup.select_one(selector):
